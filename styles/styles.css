@@ -50,8 +50,9 @@ body {
 
   & .emoji-transparent {
     position: absolute;
-    top: -0.5em;
-    left: 0.8em;
+    top: -30px;
+    left: 55px;
+    max-width: 70px;
     transform: rotate(20deg) scale(70%);
   }
 }
@@ -548,6 +549,7 @@ body {
   .calidad-card.card-uno,
   .calidad-card.card-tres {
     text-align: right;
+    align-self: stretch
   }
 }
 
