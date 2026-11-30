@@ -27,7 +27,6 @@
       hreflang="x-default"
       href="/es/"
     />
-
     <script>
       const locales = ["eu", "es"];
       const saved = localStorage.getItem("locale");
@@ -36,7 +35,7 @@
         ? saved
         : (navigator.languages || [navigator.language])
             .map((language) => language.slice(0, 2).toLowerCase())
-            .find((language) => locales.includes(language)) || "eu";
+            .find((language) => locales.includes(language)) || "es";
 
       localStorage.setItem("locale", preferred);
       location.replace(`/${preferred}/`);
