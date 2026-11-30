@@ -6,11 +6,51 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0"
     />
-    <title>
-      ¿Toca renovar el DNI o el pasaporte en Getxo? Fotos de calidad profesional
-      y validacion biométrica para mas de 70 paises en el estudio Argazkilur en
-      la plaza de Villamonte, Algorta.
-    </title>
+    <meta
+      name="description"
+      content="Fotos de DNI y pasaporte en Getxo, junto al metro de Algorta. Sin cita previa, con calidad profesional y validación biométrica para 87 países."
+    />
+    <title>Fotos de DNI y pasaporte en Getxo | Argazkilur</title>
+    <link rel="canonical" href="https://argazkilur.eus/es/" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/assets/images/favicon.svg"
+      sizes="any"
+    />
+    <meta name="theme-color" content="#F5D900" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Argazkilur" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale:alternate" content="eu_ES" />
+    <meta
+      property="og:title"
+      content="Fotos de DNI y pasaporte en Getxo | Argazkilur"
+    />
+    <meta
+      property="og:description"
+      content="Fotos de DNI y pasaporte en Getxo, junto al metro de Algorta. Sin cita previa, con calidad profesional y validación biométrica para 87 países."
+    />
+    <meta property="og:url" content="https://argazkilur.eus/es/" />
+    <meta
+      property="og:image"
+      content="https://argazkilur.eus/assets/images/logo-old-new.png"
+    />
+    <meta property="og:image:alt" content="Logotipo de Argazkilur" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Fotos de DNI y pasaporte en Getxo | Argazkilur"
+    />
+    <meta
+      name="twitter:description"
+      content="Fotos de DNI y pasaporte en Getxo, junto al metro de Algorta. Sin cita previa, con calidad profesional y validación biométrica para 87 países."
+    />
+    <meta
+      name="twitter:image"
+      content="https://argazkilur.eus/assets/images/logo-old-new.png"
+    />
+    <meta name="twitter:image:alt" content="Logotipo de Argazkilur" />
     <link
       rel="stylesheet"
       href="/styles/styles.css"
@@ -37,10 +77,51 @@
       hreflang="x-default"
       href="https://argazkilur.eus/"
     />
-    <link
-      rel="preconnect"
-      href="https://argazkilur.eus/"
-    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://argazkilur.eus/#business",
+        "name": "Argazkilur",
+        "url": "https://argazkilur.eus/es/",
+        "image": "https://argazkilur.eus/assets/images/logo-old-new.png",
+        "telephone": "+34 944 302 771",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Plaza Villamonte A-2, Calle Bolue 3BIS",
+          "addressLocality": "Getxo",
+          "addressRegion": "Bizkaia",
+          "addressCountry": "ES"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:30",
+            "closes": "13:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "17:00",
+            "closes": "19:30"
+          }
+        ]
+      }
+    </script>
+    <script src="/assets/js/locale.js" defer></script>
   </head>
   <body>
     <main>
@@ -382,11 +463,5 @@
         </p>
       </footer>
     </main>
-    <script>
-      const languageLink = document.querySelector(".hero-lang a");
-      languageLink.addEventListener("click", () => {
-        localStorage.setItem("locale", languageLink.dataset.locale);
-      });
-    </script>
   </body>
 </html>
