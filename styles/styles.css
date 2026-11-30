@@ -712,8 +712,8 @@ body {
     margin-top: 4rem;
     max-width: 85vw;
     align-self: end;
-    border: 0.5rem solid var(--rojo);
-    border-radius: 1.6rem;
+    border: 0.5rem solid var(--amarillo);
+    border-radius: 0.6rem;
     rotate: 5deg;
   }
 
@@ -758,7 +758,7 @@ body {
       margin-top: 6rem;
       align-self: center;
       border-width: 1rem;
-      border-radius: 1.6rem;
+      border-radius: 0.8rem;
     }
 
     & .action-btn-ubicacion {
