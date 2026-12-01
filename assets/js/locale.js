@@ -19,6 +19,18 @@ if (languageLink) {
   });
 }
 
+const appleMapsLinks = document.querySelectorAll("[data-map-link]");
+const isAppleDevice = /(Macintosh|iPhone|iPad|iPod)/i.test(navigator.userAgent);
+
+if (isAppleDevice) {
+  const appleMapsUrl =
+    "https://maps.apple.com/place?map=explore&place-id=IA3CCC4205AB4DDF&address=Calle+Bolue%2C+3BIS%2C+48991+Getxo%2C+Bizkaia%2C+Spain&coordinate=43.350724%2C-3.008596&name=Argazkilur&_provider=9902";
+
+  appleMapsLinks.forEach((link) => {
+    link.href = appleMapsUrl;
+  });
+}
+
 if (document.documentElement.hasAttribute("data-locale-redirect")) {
   let savedLocale;
 
