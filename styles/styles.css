@@ -877,7 +877,7 @@ body {
     background-color: var(--rojo);
     margin-top: 3rem;
     border-radius: 8px;
-    padding: 0.8rem 2rem;
+    padding: 0.6rem 2rem;
     display: flex;
     gap: 1rem;
     justify-content: center;
@@ -909,7 +909,7 @@ body {
     }
 
     & h3 {
-      margin: 3rem 0 0.5rem;
+      margin: 4rem 0 0.5rem;
     }
 
 
