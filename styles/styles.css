@@ -50,9 +50,9 @@ body {
 
   & .emoji-transparent {
     position: absolute;
-    top: -30px;
-    left: 55px;
-    max-width: 70px;
+    top: -0.6em;
+    left: 0.2em;
+    max-width: 1em;
     transform: rotate(20deg) scale(70%);
   }
 }
