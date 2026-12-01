@@ -296,7 +296,7 @@ body {
 }
 
 .como-funciona-card.card-cuatro .cfc-sombra-2 {
-  margin-right: 0;
+  /* margin-right: 0; */
 }
 
 .cfc-sombra-1 {
@@ -405,7 +405,7 @@ body {
 
     & .cfc-sombra-2 {
       margin-right: 0;
-      margin-left: clamp(0.375rem, -0.0852rem + 2.0455vw, 1.5rem);
+      /* margin-left: clamp(0.375rem, -0.0852rem + 2.0455vw, 1.5rem); */
     }
 
     & .barra-horisontal {
