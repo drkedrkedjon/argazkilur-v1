@@ -280,9 +280,23 @@ body {
   padding: 0.2em;
 }
 
+.como-funciona-card.card-cuatro .cfc-title {
+  flex: 0 1 calc(100% - 107px);
+  min-width: 0;
+}
+
 .cfc-image-container {
   display: flex;
   align-items: flex-end;
+  flex-shrink: 0;
+}
+
+.como-funciona-card.card-cuatro .cfc-image-container {
+  width: 107px;
+}
+
+.como-funciona-card.card-cuatro .cfc-sombra-2 {
+  margin-right: 0;
 }
 
 .cfc-sombra-1 {
@@ -385,6 +399,11 @@ body {
     }
 
     & .cfc-sombra-1 {
+      margin-right: 0;
+      margin-left: clamp(0.375rem, -0.0852rem + 2.0455vw, 1.5rem);
+    }
+
+    & .cfc-sombra-2 {
       margin-right: 0;
       margin-left: clamp(0.375rem, -0.0852rem + 2.0455vw, 1.5rem);
     }
