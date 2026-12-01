@@ -719,7 +719,9 @@ body {
 
   & .mapa-osm {
     margin-top: 4rem;
-    max-width: 85vw;
+    /* width: 80vw;
+    max-width: 100%; */
+    width: min(80vw, 100%);
     align-self: end;
     border: 0.3rem solid var(--rojo);
     border-radius: 0.6rem;

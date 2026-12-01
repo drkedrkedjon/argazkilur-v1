@@ -38,7 +38,7 @@ h2 {
 
 h3 {
   font-size: clamp(2.25rem, 1.547vw + 1.887rem, 3.125rem);
-  /* line-height: clamp(2.25rem, 2.652vw + 1.628rem, 3.75rem); */
+
   line-height: 0.9;
 }
 
@@ -49,8 +49,8 @@ h3 {
     "wdth" 75,
     "opsz" 100;
   text-align: center;
-  /* font-size: clamp(4rem, 1.768vw + 3.586rem, 5rem);
-  line-height: clamp(3.6rem, 2.475vw + 3.02rem, 5rem); */
+  hyphens: auto;
+  overflow-wrap: anywhere;
   font-size: clamp(4rem, 3.536vw + 3.171rem, 6rem);
   line-height: clamp(3.6rem, 4.243vw + 2.606rem, 6rem);
   text-shadow: var(--text-shadow-headers);
