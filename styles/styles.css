@@ -721,9 +721,10 @@ body {
     margin-top: 4rem;
     max-width: 85vw;
     align-self: end;
-    border: 0.5rem solid var(--amarillo);
+    border: 0.3rem solid var(--rojo);
     border-radius: 0.6rem;
     rotate: 5deg;
+    max-width: 70rem;
   }
 
   & .action-btn-ubicacion {
@@ -755,8 +756,6 @@ body {
     & .mapa-osm {
       margin-top: 6rem;
       align-self: center;
-      border-width: 1rem;
-      border-radius: 0.8rem;
     }
 
     & p {
