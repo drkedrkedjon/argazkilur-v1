@@ -9,6 +9,7 @@
 
   --text-shadow-headers: 1px 5px 5px rgba(0, 0, 0, 0.3), 0 10px 10px rgba(0, 0, 0, 0.1);
   --box-shadow: 1px 5px 5px rgba(0, 0, 0, 0.3), 0 10px 10px rgba(0, 0, 0, 0.1);
+  --box-shadow-hover: 2px 8px 8px rgba(0, 0, 0, 0.4), 0 12px 12px rgba(0, 0, 0, 0.2);
 
   --wavy-top:
     shape(from 0 100%, vline to 20px, curve to 8.33% 8px with 5.56% 10px, smooth to 13.89% 16.5px, smooth to 19.44% 14.5px, smooth to 25% 21px, smooth to 30.56% 23px, smooth to 36.11% 22.5px, smooth to 41.67% 23px, smooth to 47.22% 18.5px, smooth to 52.78% 22.5px, smooth to 58.33% 21px, smooth to 63.89% 32px, smooth to 69.44% 21.5px, smooth to 75% 12.5px, smooth to 80.56% 16.5px, smooth to 86.11% 11px, smooth to 91.67% 9.5px, smooth to 100% 20px, vline to 100%, hline to 0);
