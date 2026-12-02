@@ -17,18 +17,28 @@ body {
 }
 
 .btn {
-  font-size: 2rem;
+  font-size: clamp(1.625rem, 1.4716rem + 0.6818vw, 2rem);
   text-decoration: none;
   background-color: var(--azul);
   color: var(--blanco);
   padding: 0.4em 1.4em;
-  border-radius: 50px;
+  border-radius: 15px;
+  corner-shape: scoop;
   border: 0.2em solid var(--blanco);
   box-shadow: var(--box-shadow);
   font-variation-settings:
     "wght" 700,
     "wdth" 75,
     "opsz" 30;
+  transition: all 0.5s ease-in-out;
+}
+
+.btn:hover,
+.btn:focus {
+  box-shadow: var(--box-shadow-hover);
+  scale: 1.05;
+  corner-shape: notch;
+  border-radius: 10px;
 }
 
 /* HERO SECTION START */
@@ -83,7 +93,7 @@ body {
   box-shadow: var(--box-shadow);
   background-color: var(--purpura-oscura);
   color: var(--blanco);
-  padding-left: 0.2em;
+  padding: 0.2em;
   padding-inline: 1.6em;
   text-transform: uppercase;
   overflow: hidden;
@@ -91,13 +101,15 @@ body {
     "wght" 700,
     "wdth" 100,
     "opsz" 10;
-
-  & a {
-    color: inherit;
-    text-decoration: none;
-  }
+  scale: 1.1;
+  transition: all 0.5s ease-in-out;
+  text-decoration: none;
 }
 
+.hero-lang:hover {
+  box-shadow: var(--box-shadow-hover);
+  scale: 1.2;
+}
 
 .hero-title {
   grid-column: 2/3;
@@ -166,8 +178,9 @@ body {
   }
 
   .hero-lang {
-    padding-left: 0.6em;
+    padding-block: 0.6em;
     padding-inline: 2em;
+
   }
 
   .hero-title {
@@ -738,12 +751,11 @@ body {
 
   & .mapa-osm {
     margin-top: 4rem;
-    /* width: 80vw;
-    max-width: 100%; */
     width: min(80vw, 100%);
     align-self: end;
-    border: 0.3rem solid var(--rojo);
-    border-radius: 0.6rem;
+    border: 0.4rem solid var(--rojo);
+    border-radius: 1em;
+    corner-shape: scoop;
     rotate: 5deg;
     max-width: 70rem;
   }
@@ -777,6 +789,8 @@ body {
     & .mapa-osm {
       margin-top: 6rem;
       align-self: center;
+      border: 0.8rem solid var(--rojo);
+      border-radius: 2em;
     }
 
     & p {
