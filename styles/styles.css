@@ -1,13 +1,207 @@
-@import url("./reset.css");
-@import url("./colors.css");
-@import url("./fonts.css");
+/* @import url("./reset.css"); */
+/* @import url("./colors.css"); */
+/* @import url("./fonts.css"); */
+/* RESET */
+/*
+  Josh's Custom CSS Reset
+  https://www.joshwcomeau.com/css/custom-css-reset/
+*/
 
+/* Mixed with this cool one (those with comment): 
+  A (more) Modern CSS Reset: Andy Bell
+  https: //piccalil.li/blog/a-more-modern-css-reset/
+*/
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+/* Prevent font size inflation */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+body {
+  /* min-height: 100vh; */
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+  padding: 0;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+/* Make sure textareas without a rows attribute are not tiny */
+textarea:not([rows]) {
+  min-height: 10em
+}
+
+/* Anything that has been anchored to should have extra scroll margin */
+:target {
+  scroll-margin-block: 5ex;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1,
+h2,
+h3,
+h4,
+button,
+input,
+label {
+  line-height: 1.1;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* h1, */
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+  hyphens: auto;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+/* COLORS */
 :root {
   --padding-block-big: clamp(8rem, 7.1818rem + 3.6364vw, 10rem);
   --padding-block-small: clamp(6rem, 5.1818rem + 3.6364vw, 8rem);
   --padding-inline-big: 2rem;
   --padding-inline-small: 1rem;
+
+  --negro: #1A1A1A;
+  --blanco: #FFFCE4;
+  --amarillo: #F5D900;
+  --purpura: #BB00FF;
+  --purpura-oscura: #9600CC;
+  --azul: #0700DD;
+  --rojo: #FF0000;
+
+  --text-shadow-headers: 1px 5px 5px rgba(0, 0, 0, 0.3), 0 10px 10px rgba(0, 0, 0, 0.1);
+  --box-shadow: 1px 5px 5px rgba(0, 0, 0, 0.3), 0 10px 10px rgba(0, 0, 0, 0.1);
+  --box-shadow-hover: 2px 8px 8px rgba(0, 0, 0, 0.4), 0 12px 12px rgba(0, 0, 0, 0.2);
+
+  --wavy-top:
+    shape(from 0 100%, vline to 20px, curve to 8.33% 8px with 5.56% 10px, smooth to 13.89% 16.5px, smooth to 19.44% 14.5px, smooth to 25% 21px, smooth to 30.56% 23px, smooth to 36.11% 22.5px, smooth to 41.67% 23px, smooth to 47.22% 18.5px, smooth to 52.78% 22.5px, smooth to 58.33% 21px, smooth to 63.89% 32px, smooth to 69.44% 21.5px, smooth to 75% 12.5px, smooth to 80.56% 16.5px, smooth to 86.11% 11px, smooth to 91.67% 9.5px, smooth to 100% 20px, vline to 100%, hline to 0);
+  --wavy-bottom:
+    shape(from 0 0, vline to calc(100% - 20px), curve to 8.33% calc(100% - 8px) with 5.56% calc(100% - 10px), smooth to 13.89% calc(100% - 16.5px), smooth to 19.44% calc(100% - 14.5px), smooth to 25% calc(100% - 21px), smooth to 30.56% calc(100% - 23px), smooth to 36.11% calc(100% - 22.5px), smooth to 41.67% calc(100% - 23px), smooth to 47.22% calc(100% - 18.5px), smooth to 52.78% calc(100% - 22.5px), smooth to 58.33% calc(100% - 21px), smooth to 63.89% calc(100% - 32px), smooth to 69.44% calc(100% - 21.5px), smooth to 75% calc(100% - 12.5px), smooth to 80.56% calc(100% - 16.5px), smooth to 86.11% calc(100% - 11px), smooth to 91.67% calc(100% - 9.5px), smooth to 100% calc(100% - 20px), vline to 0, hline to 0);
+  --wavy-both:
+    shape(from 0 15px, curve to 10% 8.5px with 6.67% 6px, smooth to 16.67% 7px, smooth to 23.33% 9.5px, smooth to 30% 18px, smooth to 36.67% 21.5px, smooth to 43.33% 13.5px, smooth to 50% 16.5px, smooth to 56.67% 21.5px, smooth to 63.33% 15.5px, smooth to 70% 22.5px, smooth to 76.67% 28.5px, smooth to 83.33% 23.5px, smooth to 90% 11px, smooth to 100% 15px, vline to calc(100% - 15px), curve to 90% calc(100% - 15.5px) with 93.33% calc(100% - 26px), smooth to 83.33% calc(100% - 12.5px), smooth to 76.67% calc(100% - 22.5px), smooth to 70% calc(100% - 18.5px), smooth to 63.33% calc(100% - 12.5px), smooth to 56.67% calc(100% - 21px), smooth to 50% calc(100% - 18px), smooth to 43.33% calc(100% - 8px), smooth to 36.67% calc(100% - 7.5px), smooth to 30% calc(100% - 16px), smooth to 23.33% calc(100% - 24.5px), smooth to 16.67% calc(100% - 16px), smooth to 10% calc(100% - 9px), smooth to 0 calc(100% - 15px), vline to 0);
+}
+
+/* FONTS */
+@font-face {
+  font-family: 'Mona Sans VF';
+  src:
+    url('../assets/fonts/MonaSansVF[wdth,wght,opsz,ital].woff2') format('woff2 supports variations'),
+    url('../assets/fonts/MonaSansVF[wdth,wght,opsz,ital].woff2') format('woff2-variations');
+  font-weight: 200 900;
+  font-stretch: 75% 125%;
+  font-optical-sizing: auto;
+}
+
+html {
+  font-family: 'Mona Sans VF';
+}
+
+p,
+ol {
+  /* font-size: clamp(1.313rem, 0.442vw + 1.209rem, 1.563rem);
+  line-height: clamp(2.031rem, -0.122vw + 2.128rem, 2.1rem); */
+  font-size: clamp(1.25rem, 0.552vw + 1.121rem, 1.563rem);
+  line-height: clamp(1.625rem, 1.271vw + 1.327rem, 2.344rem);
+  font-variation-settings: "wght" 400,
+    "wdth" 100,
+    "opsz" 10;
+}
+
+h2 {
+  color: var(--negro);
+  font-size: clamp(1.5rem, 1.326vw + 1.189rem, 2.25rem);
+  line-height: clamp(1.65rem, 1.856vw + 1.215rem, 2.7rem);
+  font-variation-settings:
+    "wght" 700,
+    "wdth" 100,
+    "opsz" 10;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: clamp(2.25rem, 1.547vw + 1.887rem, 3.125rem);
+
+  line-height: 0.9;
+}
+
+.pitch {
+  color: var(--negro);
+  font-variation-settings:
+    "wght" 700,
+    "wdth" 75,
+    "opsz" 100;
+  text-align: center;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+  font-size: clamp(4rem, 3.536vw + 3.171rem, 6rem);
+  line-height: clamp(3.6rem, 4.243vw + 2.606rem, 6rem);
+  text-shadow: var(--text-shadow-headers);
+  margin-inline: clamp(0rem, -3.5795rem + 15.9091vw, 8.75rem);
+  max-width: 80rem;
+  align-self: center;
 }
 
 body {
